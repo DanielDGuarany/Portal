@@ -1,0 +1,13 @@
+PORTAL GUARANY — PACOTE PWA (INSTALÁVEL NO CELULAR)
+=====================================================
+
+Este pacote contém o Portal Guarany pronto para ser publicado em qualquer servidor HTTPS gratuito e instalado direto na tela inicial do Android e iPhone (sem precisar de Play Store ou App Store).
+
+COMO PUBLICAR EM 1 MINUTO PARA COMPARTILHAR COM A EQUIPE:
+1. Extraia este arquivo ZIP em uma pasta no computador (com os arquivos index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png).
+2. Acesse https://app.netlify.com/drop (ou Vercel / GitHub Pages / servidor da empresa) e arraste a pasta extraída.
+3. Ele vai gerar um link HTTPS (ex.: https://portal-guarany.netlify.app). Envie esse link no WhatsApp para o pessoal!
+
+COMO INSTALAR NO CELULAR:
+- Android (Google Chrome): abra o link e toque no banner "Instalar aplicativo" (ou Menu ⋮ -> "Instalar aplicativo").
+- iPhone (Safari): abra o link, toque no botão Compartilhar (quadrado com seta) -> "Adicionar à Tela de Início".
